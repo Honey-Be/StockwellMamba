@@ -1,0 +1,6 @@
+[project]
+name = "stockwell-mamba"
+version = "0.0.1"
+description = "Complex 2D SSM for image inspired by Vision 2DMamba and Discrete Orthogonal Stockwell Transform"
+requires-python = ">=3.14"
+dependencies = ["torch>=2.9", "torchvision>=0.24", "safetensors"]
