@@ -69,4 +69,17 @@ print(f"Output shape: {y.shape}") # (1, 3, 224, 224)
 6. **Residual Connection**: $x + Recon(x)$
 
 ## 📜 라이선스 (License)
-이 프로젝트는 GNU LGPLv2.1+ 라이선스를 따릅니다. 자세한 내용은 LICENSE 파일을 참고하세요.
+Copyright (C) 2026 윤병익
+
+This library is free software; you can redistribute it and/or modify it
+under the terms of the GNU Lesser General Public License as published
+by the Free Software Foundation; either version 2.1 of the License,
+or any later version.
+
+This library is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public License
+along with this library; if not, see <http://www.gnu.org/licenses/>.
